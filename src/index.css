@@ -1,0 +1,98 @@
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  color: white;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background-color: #060913; /* Deep, professional dark indigo/black base */
+  position: relative;
+}
+
+/* Premium Floating Glowing Shapes - High-End Glassmorphism Background */
+body::before {
+  content: "";
+  position: fixed;
+  top: -20%;
+  left: -15%;
+  width: 75vw;
+  height: 75vh;
+  background: radial-gradient(circle, rgba(76, 29, 149, 0.75) 0%, transparent 70%);
+  filter: blur(100px);
+  z-index: -2;
+  pointer-events: none;
+  animation: floatOrbPremium1 24s ease-in-out infinite alternate;
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  bottom: -20%;
+  right: -15%;
+  width: 85vw;
+  height: 85vh;
+  background: radial-gradient(circle, rgba(30, 58, 138, 0.65) 0%, rgba(37, 99, 235, 0.35) 45%, transparent 70%);
+  filter: blur(120px);
+  z-index: -2;
+  pointer-events: none;
+  animation: floatOrbPremium2 28s ease-in-out infinite alternate-reverse;
+}
+
+/* Animations for the abstract soft shapes */
+@keyframes floatOrbPremium1 {
+  0% {
+    transform: translate(0, 0) scale(0.9);
+  }
+  50% {
+    transform: translate(10vw, 8vh) scale(1.1);
+  }
+  100% {
+    transform: translate(-5vw, 15vh) scale(1);
+  }
+}
+
+@keyframes floatOrbPremium2 {
+  0% {
+    transform: translate(0, 0) scale(1.1);
+  }
+  50% {
+    transform: translate(-12vw, -10vh) scale(0.95);
+  }
+  100% {
+    transform: translate(8vw, -15vh) scale(1.05);
+  }
+}
+
+/* Subtle overlay noise/texture layer to make gradients even smoother and more professional without banding */
+html::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: -1;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.04'/%3E%3C/svg%3E");
+}
+
+/* Fix extra spacing inside message bubbles caused by markdown paragraphs */
+.msg-bubble-content p {
+  margin: 0 0 8px 0;
+  line-height: 1.5;
+}
+
+.msg-bubble-content p:last-child {
+  margin-bottom: 0;
+}
+
+.msg-bubble-content ul, 
+.msg-bubble-content ol {
+  margin: 8px 0;
+  padding-left: 24px;
+}
+
+.msg-bubble-content ul:last-child, 
+.msg-bubble-content ol:last-child {
+  margin-bottom: 0;
+}
+

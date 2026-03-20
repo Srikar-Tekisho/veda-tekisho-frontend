@@ -1,0 +1,346 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+/* --- Logo Spin Animation --- */
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* --- Chat Widget Animation --- */
+@keyframes slideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slide-up {
+  animation: slideUp 0.3s ease-out;
+}
+
+/* --- Optional Button Hover Effect --- */
+button:hover {
+  opacity: 0.95;
+  transition: opacity 0.2s ease;
+}
+.fade-in {
+  opacity: 0;
+  animation: fadeIn ease 1.5s forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* --- Avatar Glow Animation --- */
+@keyframes pulseGlow {
+  0% {
+    box-shadow: 0 0 0 0 rgba(37, 99, 235, 0.5);
+  }
+  70% {
+    box-shadow: 0 0 0 15px rgba(37, 99, 235, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(37, 99, 235, 0);
+  }
+}
+
+.glow-avatar {
+  animation: pulseGlow 2s infinite;
+}
+@keyframes pulseBot {
+  0% {
+    transform: scale(1);
+    opacity: 0.9;
+  }
+  50% {
+    transform: scale(1.15);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 0.9;
+  }
+}
+
+.bot-pulse {
+  animation: pulseBot 1.5s ease-in-out infinite;
+}
+
+/* Chat Widget Animations */
+@keyframes slideUp {
+  from {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(30, 58, 138, 0.3);
+    transform: scale(1);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(30, 58, 138, 0.5);
+    transform: scale(1.05);
+  }
+}
+/* --- Animated Gradient Background --- */
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Hero video styles */
+.hero-section{
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-video{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+}
+
+@media (max-width: 768px) {
+  .hero-video{
+    object-fit: cover;
+  }
+}
+/* ===== CHAT WIDGET MOBILE ===== */
+.chat-widget-open {
+  position: fixed !important;
+  bottom: 20px !important;
+  right: 20px !important;
+  width: 370px !important;
+  height: min(560px, calc(100vh - 40px)) !important;
+  border-radius: 16px !important;
+  z-index: 9999;
+}
+
+@media (max-width: 480px) {
+  .chat-widget-open {
+    bottom: 0 !important;
+    right: 0 !important;
+    left: 0 !important;
+    top: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    height: 100dvh !important;
+    border-radius: 0 !important;
+  }
+
+  .chat-float-button {
+    bottom: 16px !important;
+    right: 16px !important;
+  }
+
+  .chat-float-bubble {
+    bottom: 88px !important;
+    right: 16px !important;
+    max-width: 170px !important;
+  }
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+@media (max-width: 600px) {
+  /* Navbar */
+  nav {
+    padding: 12px 16px !important;
+  }
+
+  /* Hero */
+  section#home {
+    padding: 80px 16px !important;
+    min-height: 60vh !important;
+  }
+
+  /* Services grid: single column */
+  section#services > div > div {
+    width: 100% !important;
+    box-sizing: border-box;
+  }
+
+  section#services > div {
+    flex-direction: column !important;
+    align-items: center !important;
+    padding: 0 16px !important;
+  }
+
+  section#services {
+    padding: 60px 16px !important;
+  }
+
+  /* Contact */
+  section#contact {
+    padding: 60px 16px !important;
+  }
+
+  /* Chat widget: smaller on mobile */
+  /* The widget is fixed-positioned and already uses min() for height */
+}
+
+/* Tablet */
+@media (max-width: 900px) and (min-width: 601px) {
+  nav {
+    padding: 16px 24px !important;
+  }
+
+  section#services > div {
+    gap: 20px !important;
+  }
+
+  section#services > div > div {
+    width: calc(50% - 20px) !important;
+    box-sizing: border-box;
+  }
+}
+
+/* Ensure images/videos never overflow */
+img, video {
+  max-width: 100%;
+}
+
+/* Prevent horizontal scroll */
+body {
+  overflow-x: hidden;
+}
+
+.wave-bar {
+  width: 6px;
+  background: #38bdf8;
+  height: 10px;
+  border-radius: 6px;
+  animation: wave 1s infinite ease-in-out;
+}
+
+.wave-bar:nth-child(1) { animation-delay: 0s; }
+.wave-bar:nth-child(2) { animation-delay: 0.1s; }
+.wave-bar:nth-child(3) { animation-delay: 0.2s; }
+.wave-bar:nth-child(4) { animation-delay: 0.3s; }
+.wave-bar:nth-child(5) { animation-delay: 0.4s; }
+
+@keyframes wave {
+  0%   { height: 10px; }
+  50%  { height: 45px; }
+  100% { height: 10px; }
+}
+
+/* Global voice button pulse */
+@keyframes voicePulse {
+  0%, 100% {
+    box-shadow: 0 0 8px rgba(239, 68, 68, 0.5);
+    transform: scale(1);
+  }
+  50% {
+    box-shadow: 0 0 18px rgba(239, 68, 68, 0.85);
+    transform: scale(1.08);
+  }
+}
